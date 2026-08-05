@@ -1,23 +1,9 @@
 [
   {
-    "name": "ʘ",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000017118.wav",
-    "id": "0000017118",
-    "parts": null
-  },
-  {
     "name": "1",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000001729.wav",
     "id": "0000001729",
-    "parts": null
-  },
-  {
-    "name": "1on1 Soccer",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000031808.wav",
-    "id": "0000031808",
     "parts": null
   },
   {
@@ -84,10 +70,10 @@
     "parts": null
   },
   {
-    "name": "1v1.Lol",
+    "name": "1on1 Soccer",
     "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000026377.wav",
-    "id": "0000026377",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000031808.wav",
+    "id": "0000031808",
     "parts": null
   },
   {
@@ -98,10 +84,10 @@
     "parts": null
   },
   {
-    "name": "2D Shooting",
+    "name": "1v1.Lol",
     "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000002808.wav",
-    "id": "0000002808",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000026377.wav",
+    "id": "0000026377",
     "parts": null
   },
   {
@@ -140,24 +126,10 @@
     "parts": null
   },
   {
-    "name": "3D Pinball Space Cadet",
+    "name": "2D Shooting",
     "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000023450.wav",
-    "id": "0000023450",
-    "parts": null
-  },
-  {
-    "name": "3Dash",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000022784.wav",
-    "id": "0000022784",
-    "parts": null
-  },
-  {
-    "name": "3Dash Editor",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000022784.wav",
-    "id": "0000022784",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000002808.wav",
+    "id": "0000002808",
     "parts": null
   },
   {
@@ -203,10 +175,24 @@
     "parts": null
   },
   {
-    "name": "4Th And Goal",
+    "name": "3D Pinball Space Cadet",
     "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000017757.wav",
-    "id": "0000017757",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000023450.wav",
+    "id": "0000023450",
+    "parts": null
+  },
+  {
+    "name": "3Dash",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000022784.wav",
+    "id": "0000022784",
+    "parts": null
+  },
+  {
+    "name": "3Dash Editor",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000022784.wav",
+    "id": "0000022784",
     "parts": null
   },
   {
@@ -214,6 +200,13 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000008229.wav",
     "id": "0000008229",
+    "parts": null
+  },
+  {
+    "name": "4Th And Goal",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000017757.wav",
+    "id": "0000017757",
     "parts": null
   },
   {
@@ -280,17 +273,10 @@
     "parts": null
   },
   {
-    "name": "Achillies",
+    "name": "A Dance of Fire and Ice",
     "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000022308.wav",
-    "id": "0000022308",
-    "parts": null
-  },
-  {
-    "name": "Achillies 2",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000022308.wav",
-    "id": "0000022308",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000009037.wav",
+    "id": "0000009037",
     "parts": null
   },
   {
@@ -335,27 +321,6 @@
     ]
   },
   {
-    "name": "Akoopa's Revenge",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000014766.wav",
-    "id": "0000014766",
-    "parts": null
-  },
-  {
-    "name": "Akoopa's Revenge 2",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000014766.wav",
-    "id": "0000014766",
-    "parts": null
-  },
-  {
-    "name": "Apotris",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000009985.wav",
-    "id": "0000009985",
-    "parts": null
-  },
-  {
     "name": "A Small World Cup",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000019453.wav",
@@ -363,38 +328,10 @@
     "parts": null
   },
   {
-    "name": "Astynax",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000028378.wav",
-    "id": "0000028378",
-    "parts": null
-  },
-  {
-    "name": "Aviamasters",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000008615.wav",
-    "id": "0000008615",
-    "parts": null
-  },
-  {
-    "name": "Aviamasters Buggy",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000008615.wav",
-    "id": "0000008615",
-    "parts": null
-  },
-  {
     "name": "A Walk In The Forest v1.0",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000000196.wav",
     "id": "0000000196",
-    "parts": null
-  },
-  {
-    "name": "Axe Battler",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000027010.wav",
-    "id": "0000027010",
     "parts": null
   },
   {
@@ -454,17 +391,24 @@
     "parts": null
   },
   {
+    "name": "Achillies",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000022308.wav",
+    "id": "0000022308",
+    "parts": null
+  },
+  {
+    "name": "Achillies 2",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000022308.wav",
+    "id": "0000022308",
+    "parts": null
+  },
+  {
     "name": "Acko's Mach Bike Challenge V1.0",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000020732.wav",
     "id": "0000020732",
-    "parts": null
-  },
-  {
-    "name": "A Dance of Fire and Ice",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000009037.wav",
-    "id": "0000009037",
     "parts": null
   },
   {
@@ -570,6 +514,20 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000024470.wav",
     "id": "0000024470",
+    "parts": null
+  },
+  {
+    "name": "Akoopa's Revenge",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000014766.wav",
+    "id": "0000014766",
+    "parts": null
+  },
+  {
+    "name": "Akoopa's Revenge 2",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000014766.wav",
+    "id": "0000014766",
     "parts": null
   },
   {
@@ -734,13 +692,6 @@
     "parts": null
   },
   {
-    "name": "Antart Tycoon",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000002374.wav",
-    "id": "0000002374",
-    "parts": null
-  },
-  {
     "name": "Ancient Sins",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000005091.wav",
@@ -818,6 +769,13 @@
     "parts": null
   },
   {
+    "name": "Antart Tycoon",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000002374.wav",
+    "id": "0000002374",
+    "parts": null
+  },
+  {
     "name": "Antimatter Dimensions",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000000593.wav",
@@ -829,6 +787,13 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000005743.wav",
     "id": "0000005743",
+    "parts": null
+  },
+  {
+    "name": "Apotris",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000009985.wav",
+    "id": "0000009985",
     "parts": null
   },
   {
@@ -1022,6 +987,13 @@
     "parts": null
   },
   {
+    "name": "Astynax",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000028378.wav",
+    "id": "0000028378",
+    "parts": null
+  },
+  {
     "name": "Atari Adventure",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000003783.wav",
@@ -1040,6 +1012,20 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000030609.wav",
     "id": "0000030609",
+    "parts": null
+  },
+  {
+    "name": "Aviamasters",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000008615.wav",
+    "id": "0000008615",
+    "parts": null
+  },
+  {
+    "name": "Aviamasters Buggy",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000008615.wav",
+    "id": "0000008615",
     "parts": null
   },
   {
@@ -1068,6 +1054,13 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000031816.wav",
     "id": "0000031816",
+    "parts": null
+  },
+  {
+    "name": "Axe Battler",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000027010.wav",
+    "id": "0000027010",
     "parts": null
   },
   {
@@ -1603,6 +1596,13 @@
     "parts": null
   },
   {
+    "name": "Basketball Legends 1",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000005942.wav",
+    "id": "0000005942",
+    "parts": null
+  },
+  {
     "name": "Basketball Stars",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000013791.wav",
@@ -1614,13 +1614,6 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000023077.wav",
     "id": "0000023077",
-    "parts": null
-  },
-  {
-    "name": "Basketball Legends 1",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000005942.wav",
-    "id": "0000005942",
     "parts": null
   },
   {
@@ -2254,9 +2247,9 @@
     "parts": null
   },
   {
-    "name": "Brotato Paws and Claws",
+    "name": "Brotato All Pain No Gain",
     "type": "normal",
-    "url": "https://fastly.jsdelivr.net/gh/pixonetwork/galactic-lite-storage/clbrotato.html",
+    "url": "https://fastly.jsdelivr.net/gh/pixonetwork/galactic-lite-storage/brotatoapng.html",
     "id": "null",
     "parts": null
   },
@@ -2268,9 +2261,9 @@
     "parts": null
   },
   {
-    "name": "Brotato All Pain No Gain",
+    "name": "Brotato Paws and Claws",
     "type": "normal",
-    "url": "https://fastly.jsdelivr.net/gh/pixonetwork/galactic-lite-storage/brotatoapng.html",
+    "url": "https://fastly.jsdelivr.net/gh/pixonetwork/galactic-lite-storage/clbrotato.html",
     "id": "null",
     "parts": null
   },
@@ -2436,17 +2429,17 @@
     "parts": null
   },
   {
-    "name": "Cactus Mccoy 2",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000005825.wav",
-    "id": "0000005825",
-    "parts": null
-  },
-  {
     "name": "Cactus Mccoy 1",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018980.wav",
     "id": "0000018980",
+    "parts": null
+  },
+  {
+    "name": "Cactus Mccoy 2",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000005825.wav",
+    "id": "0000005825",
     "parts": null
   },
   {
@@ -3396,6 +3389,13 @@
     "parts": null
   },
   {
+    "name": "Crash Bandicoot 1",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000025968.wav",
+    "id": "0000025968",
+    "parts": null
+  },
+  {
     "name": "Crash Bandicoot 2",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000006044.wav",
@@ -3407,13 +3407,6 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000029170.wav",
     "id": "0000029170",
-    "parts": null
-  },
-  {
-    "name": "Crash Bandicoot 1",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000025968.wav",
-    "id": "0000025968",
     "parts": null
   },
   {
@@ -3935,17 +3928,17 @@
     "parts": null
   },
   {
-    "name": "Deltarune",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000032580.wav",
-    "id": "0000032580",
-    "parts": null
-  },
-  {
     "name": "Delta Traveler",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000016036.wav",
     "id": "0000016036",
+    "parts": null
+  },
+  {
+    "name": "Deltarune",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000032580.wav",
+    "id": "0000032580",
     "parts": null
   },
   {
@@ -4702,6 +4695,57 @@
     "parts": null
   },
   {
+    "name": "Eagle R Forge",
+    "type": "split",
+    "id": "0000000251",
+    "parts": [
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_00.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_01.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_02.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_03.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_04.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_05.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_06.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_07.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_08.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_09.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_10.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_11.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_12.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_13.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_14.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_15.wav"
+    ]
+  },
+  {
+    "name": "Eagle R Ultimate",
+    "type": "split",
+    "id": "0000012911",
+    "parts": [
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_00.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_01.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_02.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_03.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_04.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_05.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_06.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_07.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_08.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_09.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_10.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_11.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_12.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_13.wav"
+    ]
+  },
+  {
+    "name": "Eagle Ride",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000016631.wav",
+    "id": "0000016631",
+    "parts": null
+  },
+  {
     "name": "Eaglercraft 152",
     "type": "split",
     "id": "0000011501",
@@ -4711,6 +4755,57 @@
       "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000011501/part_02.wav",
       "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000011501/part_03.wav"
     ]
+  },
+  {
+    "name": "Eaglercraft Alpha 126 Offline",
+    "type": "split",
+    "id": "0000019746",
+    "parts": [
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000019746/part_00.wav",
+      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000019746/part_01.wav"
+    ]
+  },
+  {
+    "name": "Eaglercraft Beta 1.3 Offline",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000008776.wav",
+    "id": "0000008776",
+    "parts": null
+  },
+  {
+    "name": "Eaglercraft Beta 13 Offline",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000011240.wav",
+    "id": "0000011240",
+    "parts": null
+  },
+  {
+    "name": "Eaglercraft Indev Offline",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018345.wav",
+    "id": "0000018345",
+    "parts": null
+  },
+  {
+    "name": "Eaglercraft Indev Offline (1)",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018345.wav",
+    "id": "0000018345",
+    "parts": null
+  },
+  {
+    "name": "Eaglercraft Indev Offline (1)",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018345.wav",
+    "id": "0000018345",
+    "parts": null
+  },
+  {
+    "name": "Eaglercraft Indev Offline (2)",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000026623.wav",
+    "id": "0000026623",
+    "parts": null
   },
   {
     "name": "Eaglercraft Lite",
@@ -4807,108 +4902,6 @@
       "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000017271/part_03.wav",
       "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000017271/part_04.wav"
     ]
-  },
-  {
-    "name": "Eagle R Forge",
-    "type": "split",
-    "id": "0000000251",
-    "parts": [
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_00.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_01.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_02.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_03.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_04.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_05.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_06.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_07.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_08.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_09.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_10.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_11.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_12.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_13.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_14.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000000251/part_15.wav"
-    ]
-  },
-  {
-    "name": "Eagle R Ultimate",
-    "type": "split",
-    "id": "0000012911",
-    "parts": [
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_00.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_01.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_02.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_03.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_04.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_05.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_06.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_07.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_08.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_09.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_10.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_11.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_12.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000012911/part_13.wav"
-    ]
-  },
-  {
-    "name": "Eagle Ride",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000016631.wav",
-    "id": "0000016631",
-    "parts": null
-  },
-  {
-    "name": "Eaglercraft Alpha 126 Offline",
-    "type": "split",
-    "id": "0000019746",
-    "parts": [
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000019746/part_00.wav",
-      "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000019746/part_01.wav"
-    ]
-  },
-  {
-    "name": "Eaglercraft Beta 1.3 Offline",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000008776.wav",
-    "id": "0000008776",
-    "parts": null
-  },
-  {
-    "name": "Eaglercraft Beta 13 Offline",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000011240.wav",
-    "id": "0000011240",
-    "parts": null
-  },
-  {
-    "name": "Eaglercraft Indev Offline",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018345.wav",
-    "id": "0000018345",
-    "parts": null
-  },
-  {
-    "name": "Eaglercraft Indev Offline (1)",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018345.wav",
-    "id": "0000018345",
-    "parts": null
-  },
-  {
-    "name": "Eaglercraft Indev Offline (1)",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018345.wav",
-    "id": "0000018345",
-    "parts": null
-  },
-  {
-    "name": "Eaglercraft Indev Offline (2)",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000026623.wav",
-    "id": "0000026623",
-    "parts": null
   },
   {
     "name": "Eaglercraftl 19 V0 7 0 Offline Signed",
@@ -5041,17 +5034,17 @@
     "parts": null
   },
   {
-    "name": "Earthworm Jim 2",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000021584.wav",
-    "id": "0000021584",
-    "parts": null
-  },
-  {
     "name": "Earthworm Jim 1",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000024134.wav",
     "id": "0000024134",
+    "parts": null
+  },
+  {
+    "name": "Earthworm Jim 2",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000021584.wav",
+    "id": "0000021584",
     "parts": null
   },
   {
@@ -5357,643 +5350,6 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000000053.wav",
     "id": "0000000053",
-    "parts": null
-  },
-  {
-    "name": "FNAF",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000023686.wav",
-    "id": "0000023686",
-    "parts": null
-  },
-  {
-    "name": "Fnaf 2",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000023686.wav",
-    "id": "0000023686",
-    "parts": null
-  },
-  {
-    "name": "Fnaf 3",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000000862.wav",
-    "id": "0000000862",
-    "parts": null
-  },
-  {
-    "name": "Fnaf 3 Remastered",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000014165.wav",
-    "id": "0000014165",
-    "parts": null
-  },
-  {
-    "name": "Fnaf 4",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000020907.wav",
-    "id": "0000020907",
-    "parts": null
-  },
-  {
-    "name": "Fnaf 4 Halloween",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000032711.wav",
-    "id": "0000032711",
-    "parts": null
-  },
-  {
-    "name": "Fnaf Animatronics",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000026372.wav",
-    "id": "0000026372",
-    "parts": null
-  },
-  {
-    "name": "Fnaf Shooter",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000017698.wav",
-    "id": "0000017698",
-    "parts": null
-  },
-  {
-    "name": "Fnaf 5 Sister's Location",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000030007.wav",
-    "id": "0000030007",
-    "parts": null
-  },
-  {
-    "name": "Fnaf World",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000030328.wav",
-    "id": "0000030328",
-    "parts": null
-  },
-  {
-    "name": "Fnaw",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000004217.wav",
-    "id": "0000004217",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Animation",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000028203.wav",
-    "id": "0000028203",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' As Df",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000022266.wav",
-    "id": "0000022266",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Below Depths",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000011477.wav",
-    "id": "0000011477",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Bfd I 26",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000023111.wav",
-    "id": "0000023111",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Binary Breakdown",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000023715.wav",
-    "id": "0000023715",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Black Betrayal",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000007727.wav",
-    "id": "0000007727",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Camellia Rude Blaster",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000003249.wav",
-    "id": "0000003249",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Candy Carrier",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000027034.wav",
-    "id": "0000027034",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' City Tales",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000026138.wav",
-    "id": "0000026138",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Classified",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018238.wav",
-    "id": "0000018238",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Corrosion",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000024497.wav",
-    "id": "0000024497",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Cory",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000004443.wav",
-    "id": "0000004443",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Crunch In",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000015196.wav",
-    "id": "0000015196",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Dec I Ever",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018090.wav",
-    "id": "0000018090",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Desolation",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000014897.wav",
-    "id": "0000014897",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Do Cu Mic Txt V 3",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000009402.wav",
-    "id": "0000009402",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Doki Takeover Plus",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000001232.wav",
-    "id": "0000001232",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Drop And Roll",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000031716.wav",
-    "id": "0000031716",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Dust Tale",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000012029.wav",
-    "id": "0000012029",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Dustin",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000020339.wav",
-    "id": "0000020339",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Fleet Way",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000031576.wav",
-    "id": "0000031576",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Flipped Out",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000026167.wav",
-    "id": "0000026167",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Game Breaker Bundle",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000022462.wav",
-    "id": "0000022462",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Godot",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000014696.wav",
-    "id": "0000014696",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Golden Apple",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000015694.wav",
-    "id": "0000015694",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Hank",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000023343.wav",
-    "id": "0000023343",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Heartbreak Havoc",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000017318.wav",
-    "id": "0000017318",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Hero Brine",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000022374.wav",
-    "id": "0000022374",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Hex",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000023957.wav",
-    "id": "0000023957",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Holiday",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000028641.wav",
-    "id": "0000028641",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Hotline",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018867.wav",
-    "id": "0000018867",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Hypnos Lullaby",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000017705.wav",
-    "id": "0000017705",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Imposter 3",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000001450.wav",
-    "id": "0000001450",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Imposter V 4",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000005125.wav",
-    "id": "0000005125",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Indie Cross",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000010544.wav",
-    "id": "0000010544",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Infernal Bout",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000021962.wav",
-    "id": "0000021962",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Infinite I Rida",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000007960.wav",
-    "id": "0000007960",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Iron Lung",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000004118.wav",
-    "id": "0000004118",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Jap Creepy Pasta",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000004643.wav",
-    "id": "0000004643",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' MadNESs Poop",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000026442.wav",
-    "id": "0000026442",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Mag In Age Matches",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000004485.wav",
-    "id": "0000004485",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Mario MadNESs D Side",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000007635.wav",
-    "id": "0000007635",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Mario Port",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000028230.wav",
-    "id": "0000028230",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Mi Ku",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000008548.wav",
-    "id": "0000008548",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Mid Fight",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000015970.wav",
-    "id": "0000015970",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Mob Mod",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000026283.wav",
-    "id": "0000026283",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Neo",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000008737.wav",
-    "id": "0000008737",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Piggy Field",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000010230.wav",
-    "id": "0000010230",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Pluto Shi",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000019570.wav",
-    "id": "0000019570",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Poke Pasta Perdition",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000017995.wav",
-    "id": "0000017995",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Porifera",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000026975.wav",
-    "id": "0000026975",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Qt",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000030840.wav",
-    "id": "0000030840",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Remnants",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000012338.wav",
-    "id": "0000012338",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Retrospect Er",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000017229.wav",
-    "id": "0000017229",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Rev Mixed",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000012925.wav",
-    "id": "0000012925",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Rewrite",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000017704.wav",
-    "id": "0000017704",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Rhythmic Rev",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000020549.wav",
-    "id": "0000020549",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Rotten Smoothie",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000028678.wav",
-    "id": "0000028678",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Self Paced",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000014484.wav",
-    "id": "0000014484",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Shaggy 4 Keys",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000000684.wav",
-    "id": "0000000684",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Shaggy X Matt",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000031721.wav",
-    "id": "0000031721",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Sky",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018045.wav",
-    "id": "0000018045",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' So Hv 2",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018331.wav",
-    "id": "0000018331",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Soft",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000032331.wav",
-    "id": "0000032331",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Sonic Exe",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000003649.wav",
-    "id": "0000003649",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Sonic Exe 4",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000003649.wav",
-    "id": "0000003649",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Starlight Mayhem",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000031612.wav",
-    "id": "0000031612",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Tails Get Strolled",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000015144.wav",
-    "id": "0000015144",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Too Slow Fran",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000029356.wav",
-    "id": "0000029356",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Tricky",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000002052.wav",
-    "id": "0000002052",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Twiddle Finger",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000020520.wav",
-    "id": "0000020520",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Undertale",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018188.wav",
-    "id": "0000018188",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Void",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000021637.wav",
-    "id": "0000021637",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Vs Tabi",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000006803.wav",
-    "id": "0000006803",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Whit Ty",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018558.wav",
-    "id": "0000018558",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin' Zard Y",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000012116.wav",
-    "id": "0000012116",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin'c Hara",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000003561.wav",
-    "id": "0000003561",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin'g F Mode",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000006735.wav",
-    "id": "0000006735",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin's Trident Crisis",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000006507.wav",
-    "id": "0000006507",
-    "parts": null
-  },
-  {
-    "name": "Friday Night Funkin'wa Lten Files",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000011012.wav",
-    "id": "0000011012",
     "parts": null
   },
   {
@@ -6739,17 +6095,80 @@
     "parts": null
   },
   {
-    "name": "Friday Night Funkin'shucks V2",
+    "name": "FNAF",
     "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000001351.wav",
-    "id": "0000001351",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000023686.wav",
+    "id": "0000023686",
     "parts": null
   },
   {
-    "name": "Friday Night Funkin'wedNESday Infedility",
+    "name": "Fnaf 2",
     "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000020322.wav",
-    "id": "0000020322",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000023686.wav",
+    "id": "0000023686",
+    "parts": null
+  },
+  {
+    "name": "Fnaf 3",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000000862.wav",
+    "id": "0000000862",
+    "parts": null
+  },
+  {
+    "name": "Fnaf 3 Remastered",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000014165.wav",
+    "id": "0000014165",
+    "parts": null
+  },
+  {
+    "name": "Fnaf 4",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000020907.wav",
+    "id": "0000020907",
+    "parts": null
+  },
+  {
+    "name": "Fnaf 4 Halloween",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000032711.wav",
+    "id": "0000032711",
+    "parts": null
+  },
+  {
+    "name": "Fnaf 5 Sister's Location",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000030007.wav",
+    "id": "0000030007",
+    "parts": null
+  },
+  {
+    "name": "Fnaf Animatronics",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000026372.wav",
+    "id": "0000026372",
+    "parts": null
+  },
+  {
+    "name": "Fnaf Shooter",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000017698.wav",
+    "id": "0000017698",
+    "parts": null
+  },
+  {
+    "name": "Fnaf World",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000030328.wav",
+    "id": "0000030328",
+    "parts": null
+  },
+  {
+    "name": "Fnaw",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000004217.wav",
+    "id": "0000004217",
     "parts": null
   },
   {
@@ -6841,6 +6260,580 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000005191.wav",
     "id": "0000005191",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Animation",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000028203.wav",
+    "id": "0000028203",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' As Df",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000022266.wav",
+    "id": "0000022266",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Below Depths",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000011477.wav",
+    "id": "0000011477",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Bfd I 26",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000023111.wav",
+    "id": "0000023111",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Binary Breakdown",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000023715.wav",
+    "id": "0000023715",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Black Betrayal",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000007727.wav",
+    "id": "0000007727",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Camellia Rude Blaster",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000003249.wav",
+    "id": "0000003249",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Candy Carrier",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000027034.wav",
+    "id": "0000027034",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' City Tales",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000026138.wav",
+    "id": "0000026138",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Classified",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018238.wav",
+    "id": "0000018238",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Corrosion",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000024497.wav",
+    "id": "0000024497",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Cory",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000004443.wav",
+    "id": "0000004443",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Crunch In",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000015196.wav",
+    "id": "0000015196",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Dec I Ever",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018090.wav",
+    "id": "0000018090",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Desolation",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000014897.wav",
+    "id": "0000014897",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Do Cu Mic Txt V 3",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000009402.wav",
+    "id": "0000009402",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Doki Takeover Plus",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000001232.wav",
+    "id": "0000001232",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Drop And Roll",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000031716.wav",
+    "id": "0000031716",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Dust Tale",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000012029.wav",
+    "id": "0000012029",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Dustin",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000020339.wav",
+    "id": "0000020339",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Fleet Way",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000031576.wav",
+    "id": "0000031576",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Flipped Out",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000026167.wav",
+    "id": "0000026167",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Game Breaker Bundle",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000022462.wav",
+    "id": "0000022462",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Godot",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000014696.wav",
+    "id": "0000014696",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Golden Apple",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000015694.wav",
+    "id": "0000015694",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Hank",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000023343.wav",
+    "id": "0000023343",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Heartbreak Havoc",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000017318.wav",
+    "id": "0000017318",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Hero Brine",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000022374.wav",
+    "id": "0000022374",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Hex",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000023957.wav",
+    "id": "0000023957",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Holiday",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000028641.wav",
+    "id": "0000028641",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Hotline",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018867.wav",
+    "id": "0000018867",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Hypnos Lullaby",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000017705.wav",
+    "id": "0000017705",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Imposter 3",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000001450.wav",
+    "id": "0000001450",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Imposter V 4",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000005125.wav",
+    "id": "0000005125",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Indie Cross",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000010544.wav",
+    "id": "0000010544",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Infernal Bout",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000021962.wav",
+    "id": "0000021962",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Infinite I Rida",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000007960.wav",
+    "id": "0000007960",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Iron Lung",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000004118.wav",
+    "id": "0000004118",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Jap Creepy Pasta",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000004643.wav",
+    "id": "0000004643",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' MadNESs Poop",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000026442.wav",
+    "id": "0000026442",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Mag In Age Matches",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000004485.wav",
+    "id": "0000004485",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Mario MadNESs D Side",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000007635.wav",
+    "id": "0000007635",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Mario Port",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000028230.wav",
+    "id": "0000028230",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Mi Ku",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000008548.wav",
+    "id": "0000008548",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Mid Fight",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000015970.wav",
+    "id": "0000015970",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Mob Mod",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000026283.wav",
+    "id": "0000026283",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Neo",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000008737.wav",
+    "id": "0000008737",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Piggy Field",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000010230.wav",
+    "id": "0000010230",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Pluto Shi",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000019570.wav",
+    "id": "0000019570",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Poke Pasta Perdition",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000017995.wav",
+    "id": "0000017995",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Porifera",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000026975.wav",
+    "id": "0000026975",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Qt",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000030840.wav",
+    "id": "0000030840",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Remnants",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000012338.wav",
+    "id": "0000012338",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Retrospect Er",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000017229.wav",
+    "id": "0000017229",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Rev Mixed",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000012925.wav",
+    "id": "0000012925",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Rewrite",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000017704.wav",
+    "id": "0000017704",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Rhythmic Rev",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000020549.wav",
+    "id": "0000020549",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Rotten Smoothie",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000028678.wav",
+    "id": "0000028678",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Self Paced",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000014484.wav",
+    "id": "0000014484",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Shaggy 4 Keys",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000000684.wav",
+    "id": "0000000684",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Shaggy X Matt",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000031721.wav",
+    "id": "0000031721",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Sky",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018045.wav",
+    "id": "0000018045",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' So Hv 2",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018331.wav",
+    "id": "0000018331",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Soft",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000032331.wav",
+    "id": "0000032331",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Sonic Exe",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000003649.wav",
+    "id": "0000003649",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Sonic Exe 4",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000003649.wav",
+    "id": "0000003649",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Starlight Mayhem",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000031612.wav",
+    "id": "0000031612",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Tails Get Strolled",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000015144.wav",
+    "id": "0000015144",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Too Slow Fran",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000029356.wav",
+    "id": "0000029356",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Tricky",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000002052.wav",
+    "id": "0000002052",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Twiddle Finger",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000020520.wav",
+    "id": "0000020520",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Undertale",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018188.wav",
+    "id": "0000018188",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Void",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000021637.wav",
+    "id": "0000021637",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Vs Tabi",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000006803.wav",
+    "id": "0000006803",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Whit Ty",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018558.wav",
+    "id": "0000018558",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin' Zard Y",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000012116.wav",
+    "id": "0000012116",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin'c Hara",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000003561.wav",
+    "id": "0000003561",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin'g F Mode",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000006735.wav",
+    "id": "0000006735",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin's Trident Crisis",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000006507.wav",
+    "id": "0000006507",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin'shucks V2",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000001351.wav",
+    "id": "0000001351",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin'wa Lten Files",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000011012.wav",
+    "id": "0000011012",
+    "parts": null
+  },
+  {
+    "name": "Friday Night Funkin'wedNESday Infedility",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000020322.wav",
+    "id": "0000020322",
     "parts": null
   },
   {
@@ -7049,6 +7042,13 @@
     "parts": null
   },
   {
+    "name": "Geometry Dash 67",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000001360.wav",
+    "id": "0000001360",
+    "parts": null
+  },
+  {
     "name": "Geometry Dash Full",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000032179.wav",
@@ -7081,13 +7081,6 @@
       "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000032149/part_00.wav",
       "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000032149/part_01.wav"
     ]
-  },
-  {
-    "name": "Geometry Dash 67",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000001360.wav",
-    "id": "0000001360",
-    "parts": null
   },
   {
     "name": "Geometry Vibes",
@@ -7705,6 +7698,13 @@
     "parts": null
   },
   {
+    "name": "Hah A",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/6000012805.wav",
+    "id": "6000012805",
+    "parts": null
+  },
+  {
     "name": "Hajime Ip Po",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000001599.wav",
@@ -7754,13 +7754,6 @@
     "parts": null
   },
   {
-    "name": "Handshakes",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000025451.wav",
-    "id": "0000025451",
-    "parts": null
-  },
-  {
     "name": "Hands Of War 1",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000030634.wav",
@@ -7772,6 +7765,13 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000013063.wav",
     "id": "0000013063",
+    "parts": null
+  },
+  {
+    "name": "Handshakes",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000025451.wav",
+    "id": "0000025451",
     "parts": null
   },
   {
@@ -8325,17 +8325,17 @@
     "parts": null
   },
   {
-    "name": "Impossible Quiz 2",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000002092.wav",
-    "id": "0000002092",
-    "parts": null
-  },
-  {
     "name": "Impossible Quiz 1",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000020116.wav",
     "id": "0000020116",
+    "parts": null
+  },
+  {
+    "name": "Impossible Quiz 2",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000002092.wav",
+    "id": "0000002092",
     "parts": null
   },
   {
@@ -9756,6 +9756,13 @@
     "parts": null
   },
   {
+    "name": "Mario Builder 64 1",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000019545.wav",
+    "id": "0000019545",
+    "parts": null
+  },
+  {
     "name": "Mario Combat",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000026603.wav",
@@ -9893,13 +9900,6 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018725.wav",
     "id": "0000018725",
-    "parts": null
-  },
-  {
-    "name": "Mario Builder 64 1",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000019545.wav",
-    "id": "0000019545",
     "parts": null
   },
   {
@@ -12748,10 +12748,31 @@
     "parts": null
   },
   {
+    "name": "Poke Mon Emerald Rush Edition 2 0",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000003201.wav",
+    "id": "0000003201",
+    "parts": null
+  },
+  {
     "name": "Poke Mon Stunning Steel",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000009935.wav",
     "id": "0000009935",
+    "parts": null
+  },
+  {
+    "name": "Poke Mon Trade 'S Tac He V 1 1",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000016321.wav",
+    "id": "0000016321",
+    "parts": null
+  },
+  {
+    "name": "Poke Mon Two V 1 1",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000006148.wav",
+    "id": "0000006148",
     "parts": null
   },
   {
@@ -13375,27 +13396,6 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000001499.wav",
     "id": "0000001499",
-    "parts": null
-  },
-  {
-    "name": "Poke Mon Emerald Rush Edition 2 0",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000003201.wav",
-    "id": "0000003201",
-    "parts": null
-  },
-  {
-    "name": "Poke Mon Trade 'S Tac He V 1 1",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000016321.wav",
-    "id": "0000016321",
-    "parts": null
-  },
-  {
-    "name": "Poke Mon Two V 1 1",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000006148.wav",
-    "id": "0000006148",
     "parts": null
   },
   {
@@ -14459,6 +14459,20 @@
     "parts": null
   },
   {
+    "name": "Rocket Knight 2 1",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000002202.wav",
+    "id": "0000002202",
+    "parts": null
+  },
+  {
+    "name": "Rocket Knight 2 2",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000020603.wav",
+    "id": "0000020603",
+    "parts": null
+  },
+  {
     "name": "Rocket Knight Adventures",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000031967.wav",
@@ -14484,20 +14498,6 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000015661.wav",
     "id": "0000015661",
-    "parts": null
-  },
-  {
-    "name": "Rocket Knight 2 1",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000002202.wav",
-    "id": "0000002202",
-    "parts": null
-  },
-  {
-    "name": "Rocket Knight 2 2",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000020603.wav",
-    "id": "0000020603",
     "parts": null
   },
   {
@@ -15752,6 +15752,20 @@
     "parts": null
   },
   {
+    "name": "Snow Bros 1",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000002490.wav",
+    "id": "0000002490",
+    "parts": null
+  },
+  {
+    "name": "Snow Bros 2",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000016827.wav",
+    "id": "0000016827",
+    "parts": null
+  },
+  {
     "name": "Snow Bros GeNESis",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000018640.wav",
@@ -15826,20 +15840,6 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000021003.wav",
     "id": "0000021003",
-    "parts": null
-  },
-  {
-    "name": "Snow Bros 1",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000002490.wav",
-    "id": "0000002490",
-    "parts": null
-  },
-  {
-    "name": "Snow Bros 2",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000016827.wav",
-    "id": "0000016827",
     "parts": null
   },
   {
@@ -15943,13 +15943,6 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000032250.wav",
     "id": "0000032250",
-    "parts": null
-  },
-  {
-    "name": "Sonic Knuckles Sonic The Hedgehog 3",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000024732.wav",
-    "id": "0000024732",
     "parts": null
   },
   {
@@ -16142,6 +16135,13 @@
     "parts": null
   },
   {
+    "name": "Sonic Classic Heroes 1",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000022318.wav",
+    "id": "0000022318",
+    "parts": null
+  },
+  {
     "name": "Sonic Classics",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000022023.wav",
@@ -16205,6 +16205,13 @@
     "parts": null
   },
   {
+    "name": "Sonic In S Mw 1",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000028031.wav",
+    "id": "0000028031",
+    "parts": null
+  },
+  {
     "name": "Sonic In Sm 64",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000015869.wav",
@@ -16216,6 +16223,13 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000009296.wav",
     "id": "0000009296",
+    "parts": null
+  },
+  {
+    "name": "Sonic Knuckles Sonic The Hedgehog 3",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000024732.wav",
+    "id": "0000024732",
     "parts": null
   },
   {
@@ -16328,20 +16342,6 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000030983.wav",
     "id": "0000030983",
-    "parts": null
-  },
-  {
-    "name": "Sonic Classic Heroes 1",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000022318.wav",
-    "id": "0000022318",
-    "parts": null
-  },
-  {
-    "name": "Sonic In S Mw 1",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000028031.wav",
-    "id": "0000028031",
     "parts": null
   },
   {
@@ -16898,6 +16898,13 @@
     "parts": null
   },
   {
+    "name": "Street Fighter 2 Hf Arcade 1",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000003422.wav",
+    "id": "0000003422",
+    "parts": null
+  },
+  {
     "name": "Street Fighter 2 Turbo",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000011923.wav",
@@ -16937,13 +16944,6 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000013615.wav",
     "id": "0000013615",
-    "parts": null
-  },
-  {
-    "name": "Street Fighter 2 Hf Arcade 1",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000003422.wav",
-    "id": "0000003422",
     "parts": null
   },
   {
@@ -17080,6 +17080,20 @@
     "parts": null
   },
   {
+    "name": "Subway Surfers San Francisco 1",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000010392.wav",
+    "id": "0000010392",
+    "parts": null
+  },
+  {
+    "name": "Subway Surfers San Francisco 2",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000026732.wav",
+    "id": "0000026732",
+    "parts": null
+  },
+  {
     "name": "Subway Surfers St Petersburg",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000028091.wav",
@@ -17098,20 +17112,6 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000014106.wav",
     "id": "0000014106",
-    "parts": null
-  },
-  {
-    "name": "Subway Surfers San Francisco 1",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000010392.wav",
-    "id": "0000010392",
-    "parts": null
-  },
-  {
-    "name": "Subway Surfers San Francisco 2",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000026732.wav",
-    "id": "0000026732",
     "parts": null
   },
   {
@@ -17228,6 +17228,13 @@
   },
   {
     "name": "Super D Rome Bugs",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000011636.wav",
+    "id": "0000011636",
+    "parts": null
+  },
+  {
+    "name": "Super D Rome Bugs 1",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000011636.wav",
     "id": "0000011636",
@@ -17465,6 +17472,13 @@
     "parts": null
   },
   {
+    "name": "Super Mario World The Secret Of The 7 Golden Statues",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000027320.wav",
+    "id": "0000027320",
+    "parts": null
+  },
+  {
     "name": "Super Metroid",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000022247.wav",
@@ -17609,20 +17623,6 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000003555.wav",
     "id": "0000003555",
-    "parts": null
-  },
-  {
-    "name": "Super D Rome Bugs 1",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000011636.wav",
-    "id": "0000011636",
-    "parts": null
-  },
-  {
-    "name": "Super Mario World The Secret Of The 7 Golden Statues",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000027320.wav",
-    "id": "0000027320",
     "parts": null
   },
   {
@@ -18151,6 +18151,13 @@
     "parts": null
   },
   {
+    "name": "The Last Stand Union City 1",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000004853.wav",
+    "id": "0000004853",
+    "parts": null
+  },
+  {
     "name": "The Lone Ranger",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000015175.wav",
@@ -18183,13 +18190,6 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000012526.wav",
     "id": "0000012526",
-    "parts": null
-  },
-  {
-    "name": "The Last Stand Union City 1",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000004853.wav",
-    "id": "0000004853",
     "parts": null
   },
   {
@@ -18929,27 +18929,6 @@
     "parts": null
   },
   {
-    "name": "Undertale Lb",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000012042.wav",
-    "id": "0000012042",
-    "parts": null
-  },
-  {
-    "name": "Undertale R",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000004071.wav",
-    "id": "0000004071",
-    "parts": null
-  },
-  {
-    "name": "Undertale Yellow",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000023857.wav",
-    "id": "0000023857",
-    "parts": null
-  },
-  {
     "name": "Underneath",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000016882.wav",
@@ -18980,6 +18959,27 @@
       "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000025589/part_16.wav",
       "https://gcore.jsdelivr.net/gh/divineubg/lsd/0000025589/part_17.wav"
     ]
+  },
+  {
+    "name": "Undertale Lb",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000012042.wav",
+    "id": "0000012042",
+    "parts": null
+  },
+  {
+    "name": "Undertale R",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000004071.wav",
+    "id": "0000004071",
+    "parts": null
+  },
+  {
+    "name": "Undertale Yellow",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000023857.wav",
+    "id": "0000023857",
+    "parts": null
   },
   {
     "name": "Unfair Mario",
@@ -19828,17 +19828,17 @@
     "parts": null
   },
   {
-    "name": "Your Turn To Die",
-    "type": "normal",
-    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000000263.wav",
-    "id": "0000000263",
-    "parts": null
-  },
-  {
     "name": "You Vs 100 Ski Bidi 1",
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000019808.wav",
     "id": "0000019808",
+    "parts": null
+  },
+  {
+    "name": "Your Turn To Die",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000000263.wav",
+    "id": "0000000263",
     "parts": null
   },
   {
@@ -19977,6 +19977,13 @@
     "type": "normal",
     "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000029549.wav",
     "id": "0000029549",
+    "parts": null
+  },
+  {
+    "name": "ʘ",
+    "type": "normal",
+    "url": "https://gcore.jsdelivr.net/gh/divineubg/dsf/0000017118.wav",
+    "id": "0000017118",
     "parts": null
   }
 ]

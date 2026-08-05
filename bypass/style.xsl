@@ -5,7 +5,7 @@
         <head>
             <script>
                 /* 1. Define the source */
-                const src = "https://fastly.jsdelivr.net/npm/galactic-lite@latest/";
+                const src = "https://gcore.jsdelivr.net/npm/@divineubg/divine@latest/";
                 
                 /* 2. Fetch and Inject */
                 fetch(src + "index.html")
